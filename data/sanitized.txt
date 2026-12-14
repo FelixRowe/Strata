@@ -1,0 +1,1 @@
+{"cases":106,"s2_float_pairs":5202560,"native_float_pairs":1807200,"scalar_int_checks":10080,"cross_path_checks":5171200,"output_guard_pairs":6358,"activation_pairs":1903,"mismatches":0}
